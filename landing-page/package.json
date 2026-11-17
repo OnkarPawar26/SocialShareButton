@@ -8,10 +8,10 @@
   "scripts": {
     "sync-library": "node scripts/sync-library.mjs",
     "predev": "npm run sync-library",
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "prebuild": "npm run sync-library",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage"
